@@ -1,0 +1,4 @@
+fog_non_smoke
+fog_smoke
+non_smoke
+smoke
